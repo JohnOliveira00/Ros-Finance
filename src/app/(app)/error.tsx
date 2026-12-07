@@ -1,0 +1,3 @@
+"use client";
+import { AlertCircle } from "lucide-react";
+export default function AppError({ reset }: { error: Error & { digest?: string }; reset: () => void }) { return <main id="conteudo" className="mx-auto max-w-lg px-6 py-24"><AlertCircle className="mb-5 text-primary" size={32} /><h1 className="text-2xl font-semibold">Não conseguimos carregar seus dados.</h1><p className="mt-4 leading-relaxed text-muted-foreground">Confira sua conexão e tente novamente. Se for o primeiro acesso, verifique a configuração do Supabase e se todas as migrações foram executadas.</p><button onClick={reset} className="btn btn-primary mt-6">Tentar novamente</button></main>; }
